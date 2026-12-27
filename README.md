@@ -25,6 +25,9 @@
 | Evidence store | Local | Captures requests and responses for replayable proof |
 
 ## Demo
+[![Watch the Machoto demo — Autonomous AI Agent solving GOAD (1:28)](https://i.vimeocdn.com/video/2242124345-14ae792aea95c9e942b403c306943c5baf9029fef39d957ccb2e86a71a9da820-d?mw=1280)](https://vimeo.com/1258159548)
+
+**▶ Watch the 1:28 lab run on Vimeo:** https://vimeo.com/1258159548 · **Watch on our site:** https://machoto.cloud/#tour
 
 In our demo against GOAD (Game of Active Directory), Machoto takes a network scope to full `SEVENKINGDOMS\Administrator` forest compromise without keyboard input. It is recorded entirely against a deliberately vulnerable training lab.
 
